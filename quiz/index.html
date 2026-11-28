@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BrainBuzz | Smart Quiz</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #667eea, #764ba2, #ed6ea0);
+            padding: 20px;
+        }
+
+        .quiz-card {
+            background: white;
+            width: 100%;
+            max-width: 550px;
+            padding: 40px 30px;
+            border-radius: 25px;
+            text-align: center;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+        }
+
+        .logo {
+            font-size: 45px;
+            margin-bottom: 10px;
+        }
+
+        h1 {
+            color: #6741a5;
+            font-size: 36px;
+            margin-bottom: 12px;
+        }
+
+        .tagline {
+            color: #777;
+            margin-bottom: 25px;
+            line-height: 1.6;
+        }
+
+        .info {
+            background: #f3edff;
+            padding: 15px;
+            border-radius: 12px;
+            margin-bottom: 25px;
+            color: #60418e;
+            line-height: 1.8;
+        }
+
+        button {
+            background: linear-gradient(90deg, #7654d6, #e36ba5);
+            color: white;
+            border: none;
+            padding: 15px 35px;
+            border-radius: 30px;
+            font-size: 17px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            transform: scale(1.06);
+            box-shadow: 0 5px 15px #c5a4ed;
+        }
+
+        #result {
+            margin-top: 25px;
+            color: #6741a5;
+            font-weight: bold;
+            line-height: 1.8;
+        }
+
+        .footer {
+            margin-top: 30px;
+            color: #999;
+            font-size: 12px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="quiz-card">
+        <div class="logo">🧠✨</div>
+
+        <h1>BrainBuzz</h1>
+
+        <p class="tagline">
+            Think Smart. Answer Fast. Learn More!
+            <br>
+            Welcome to the Smart Quiz Challenge.
+        </p>
+
+        <div class="info">
+            <strong>Ready to Challenge Yourself?</strong>
+            <br>
+            Test your knowledge with fun and
+            interesting questions.
+            <br>
+            Total Questions: 6
+        </div>
+
+        <button onclick="runQuiz()">Start Quiz 🚀</button>
+
+        <div id="result"></div>
+
+        <div class="footer">
+            WEB DEVELOPMENT LAB | QUIZ PROJECT
+            <br>
+            Created by Ayushi | Roll No. 2601410085
+        </div>
+    </div>
+
+    <script src="java.js"></script>
+
+</body>
+</html>
